@@ -11,7 +11,7 @@ Desarrollada como parte del proyecto **Conflicto Armado en Colombia y sus Efecto
 No requiere copiar archivos. Instala directamente desde GitHub:
 
 ```bash
-pip install git+https://github.com/Jserpa02/CD_armed_conflict_colombia
+pip install git+https://github.com/Jserpa02/CD_pythonLibrary
 ```
 
 ---
